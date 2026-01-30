@@ -1,4 +1,4 @@
-export type PlaceholdersUsers = {
+export type PlaceholderUserType = {
     "id": number,
     "name": string,
     "username": string,

@@ -1,4 +1,4 @@
-export type UserComments = {
+export type UserCommentsType = {
     "postId": number,
     "id": number,
     "name": string,

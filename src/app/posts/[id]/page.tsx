@@ -2,7 +2,7 @@ import {FC} from "react";
 import {PostsPlaceholderType} from "@/types/placeholderPost";
 import {getPost} from "@/app/api/api";
 type Props = {
-    params: { id: string };
+    params: Promise<{ id: string }>;
 }
 
 const PostPageContent:FC<Props> = async ({params}:Props) => {

@@ -2,7 +2,7 @@ import {FC} from "react";
 import {PlaceholderUserType} from "@/types/placeholderUser";
 import {getUser} from "@/app/api/api";
 type Props = {
-    params: { id: string };
+    params: Promise<{ id: string }>;
 }
 
 const UserPageContent:FC<Props> = async ({params}:Props) => {

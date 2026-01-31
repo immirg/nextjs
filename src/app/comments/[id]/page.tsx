@@ -2,7 +2,7 @@ import {FC} from "react";
 import {getComment} from "@/app/api/api";
 import {UserCommentsType} from "@/types/placeholderComment";
 type Props = {
-    params: {id: string};
+    params: Promise<{id: string}>;
 }
 
 const CommentPageContent:FC<Props> = async ({params}:Props) => {

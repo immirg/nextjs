@@ -1,16 +1,11 @@
-import {CarType} from "@/app/types/cars";
-import {ALL_CARS_URL} from "@/app/urls/urls";
-import {AllCarsPage} from "@/app/AllCarsPage";
+import Link from "next/link";
 
-const CarsPage = async () => {
-    const response = await fetch(ALL_CARS_URL);
-    const cars: CarType[] = (await response.json()) as CarType[];
-    return (
-        <>
-            {
-                cars.map((car: CarType) => (<AllCarsPage key={car.id} item={car} />))
-            }
-        </>
-    )
+export default function Home() {
+  return (
+    <div>
+        <main>
+          <Link href={'/cars'}>CARS</Link>
+        </main>
+    </div>
+  );
 }
-export default CarsPage;

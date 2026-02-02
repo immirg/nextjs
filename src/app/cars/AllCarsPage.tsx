@@ -8,12 +8,11 @@ type Cars = {
 export const AllCarsPage:FC<Cars> = ({item}:Cars) => {
     return (
         <Link href={'/cars/' + (item.id).toString()}>
-            <div>
+            <div className='all-cars'>
                 <p>id: {item.id}</p>
                 <p>brand: {item.brand}</p>
                 <p>price: {item.price}</p>
                 <p>year: {item.year}</p>
-                <br/>
             </div>
         </Link>
     )

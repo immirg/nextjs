@@ -5,11 +5,11 @@ export const Menu = () => {
         <div className="menu">
             <ul>
                 <li>
-                    <Link href="/cars">users</Link>
+                    <Link href="/cars">cars</Link>
                 </li>
-                {/*<li>*/}
-                {/*    <Link href="/addcar">posts</Link>*/}
-                {/*</li>*/}
+                <li>
+                    <Link href="/add-a-new-car">add a new car</Link>
+                </li>
             </ul>
         </div>
     )

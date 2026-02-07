@@ -9,11 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.6.2",
+    "joi": "^18.0.2",
     "next": "16.1.5",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "better-sqlite3": "^12.6.2",
-    "@types/better-sqlite3": "^7.6.13"
+    "react-hook-form": "^7.71.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

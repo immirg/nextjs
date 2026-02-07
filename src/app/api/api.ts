@@ -5,12 +5,11 @@ export const getCarInfo = async (id: string|number) => {
     return response.json();
 }
 
-export const addCar = async (id: number, brand: string, price: number, year: number) => {
+export const addCar = async (brand: string, price: number, year: number) => {
     const headers= new Headers();
     headers.append("Content-Type", "application/json");
 
     const body = JSON.stringify({
-        "id": id,
         "brand": brand,
         "price": price,
         "year": year
